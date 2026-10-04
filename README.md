@@ -95,7 +95,7 @@ A full-stack CRM application built with **Java, Spring Boot, React.js and MySQL*
 * 🧩 Structured full-stack architecture
 * 🧪 API development and testing using Postman
 
-🔗 **[View NEXORA-CRM →](https://github.com/DurgasiShankarRao/NEXORA-CRM)**
+🔗 **[View NEXORA-CRM →](https://github.com/DurgasiSankarRao/NEXORA-CRM)**
 
 ---
 
@@ -115,7 +115,7 @@ A full-stack fashion e-commerce application developed with the MERN stack.
 * 👤 Customer and admin functionality
 * 📦 Product and order management
 
-🔗 **[View Fashion E-Commerce →](https://github.com/DurgasiShankarRao/mern-fashion-ecommerce)**
+🔗 **[View Fashion E-Commerce →](https://github.com/DurgasiSankarRao/mern-fashion-ecommerce)**
 
 ---
 
@@ -135,8 +135,8 @@ A full-stack employee management application for performing CRUD operations on e
 * 🔍 View employee details
 * 🔗 REST API integration between frontend and backend
 
-🔗 **[View Backend →](https://github.com/DurgasiShankarRao/employee-management-backend)**
-🔗 **[View Frontend →](https://github.com/DurgasiShankarRao/employee-management-frontend)**
+🔗 **[View Backend →](https://github.com/DurgasiSankarRao/employee-management-backend)**
+🔗 **[View Frontend →](https://github.com/DurgasiSankarRao/employee-management-frontend)**
 
 ---
 
@@ -146,9 +146,9 @@ I also build smaller applications to strengthen my programming, frontend develop
 
 | Project              | Technology                 | Repository                                                            |
 | -------------------- | -------------------------- | --------------------------------------------------------------------- |
-| 🌦️ Weather Forecast | HTML, CSS, JavaScript, API | [View Project](https://github.com/DurgasiShankarRao/Weather-Forecast) |
-| 🧮 Calculator        | HTML, CSS, JavaScript      | [View Project](https://github.com/DurgasiShankarRao/Calculator)       |
-| 🌐 My Portfolio      | HTML, CSS, JavaScript               | [View Project](https://github.com/DurgasiShankarRao/MyPortfolio)      |
+| 🌦️ Weather Forecast | HTML, CSS, JavaScript, API | [View Project](https://github.com/DurgasiSankarRao/Weather-Forecast) |
+| 🧮 Calculator        | HTML, CSS, JavaScript      | [View Project](https://github.com/DurgasiSankarRao/Calculator)       |
+| 🌐 My Portfolio      | HTML, CSS, JavaScript               | [View Project](https://github.com/DurgasiSankarRao/MyPortfolio)      |
 
 
 ---
@@ -156,17 +156,17 @@ I also build smaller applications to strengthen my programming, frontend develop
 # 📊 GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DurgasiShankarRao&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=DurgasiSankarRao&show_icons=true&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DurgasiShankarRao&layout=compact&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DurgasiSankarRao&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 # 🔥 Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DurgasiShankarRao&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" />
 </p>
 
 # 🎯 Current Focus
@@ -217,7 +217,7 @@ I believe the best way to improve as a developer is to continuously turn concept
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/DurgasiShankarRao">
+<a href="https://github.com/DurgasiSankarRao">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 </p>
