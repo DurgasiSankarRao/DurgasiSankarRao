@@ -81,7 +81,7 @@ I build web applications using **Java, Spring Boot, React.js, MySQL, JavaScript,
 
 ### Customer Relationship Management System
 
-A full-stack CRM application built with **Java, Spring Boot, React.js and MySQL**, designed to manage customer and business-related information through a structured web application.
+A full-stack CRM application built with **Java, Spring Boot, React.js and MySQL**, which is designed to manage customer and business-related information through a structured web application.
 
 **Tech Stack**
 
