@@ -211,7 +211,7 @@ A web application for managing employee records through an integrated frontend, 
 ## 🔥 Contribution Activity
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+  <img width="50%" src="https://github-readme-streak-stats-eight.vercel.app/?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
 </p>
 
 ---
