@@ -243,11 +243,9 @@ A web application for managing employee information through an integrated fronte
 
 ## 🔥 Contribution Streak
 
-<div align="center">
-
-<img width="85%" src="https://github-readme-streak-stats-eight.vercel.app/?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
