@@ -3,11 +3,11 @@
 
 # Hi 👋, I'm Durgasi Sankar Rao
 
-### Java Full Stack Developer | Backend Development | Web Applications
+### Java Full Stack Developer | Backend Development | Software Engineering
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;REST+APIs+%26+Backend+Development;Building+Modern+Web+Applications" alt="Typing SVG"/>
 
 **Building reliable backends. Creating modern interfaces. Solving real-world problems.**
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Java+Full+Stack+Developer;Spring+Boot+%7C+React.js+%7C+MySQL;REST+APIs+%26+Backend+Development;Building+Modern+Web+Applications;Always+Learning+and+Improving" alt="Typing SVG" />
 
 <br/>
 
@@ -17,16 +17,9 @@
 <a href="mailto:durgasisankarrao21@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
-<a href="https://github.com/DurgasiSankarRao">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
 <a href="https://github.com/DurgasiSankarRao/DSR-PORTFOLIO">
   <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white"/>
 </a>
-
-<br/><br/>
-
-<img src="https://komarev.com/ghpvc/?username=DurgasiSankarRao&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views"/>
 
 </div>
 
@@ -34,18 +27,16 @@
 
 ## 👨‍💻 About Me
 
-I'm a **B.Tech graduate in Electronics and Communication Engineering (2026)** with a strong interest in software engineering and Java full-stack development.
+I'm a **B.Tech graduate in Electronics and Communication Engineering (2026)** from Centurion University of Technology and Management, with a strong interest in software engineering and full-stack development.
 
-I enjoy building secure backend systems, designing RESTful APIs, integrating databases, and creating modern, responsive web applications.
+I enjoy developing secure backend systems, building RESTful APIs, integrating databases and creating responsive web applications.
 
-My primary development stack includes **Java, Spring Boot, React.js and MySQL**, complemented by modern frontend technologies and development tools.
-
-- 🎓 B.Tech — Centurion University of Technology and Management
 - 💻 Focused on Java Full Stack and Backend Development
-- 🔐 Interested in application security, authentication and authorization
-- 🏗️ Building practical applications with structured architecture
+- ☕ Working with Java, Spring Boot, Spring Security and Hibernate
+- 🌐 Building modern and responsive web applications
+- 🔐 Interested in authentication, authorization and application security
 - 🌱 Continuously improving my programming and problem-solving skills
-- 💼 Open to entry-level Software Engineer, Java Developer and Full Stack Developer opportunities
+- 💼 Open to Software Engineer, Java Developer and Full Stack Developer opportunities
 
 ---
 
@@ -56,7 +47,6 @@ My primary development stack includes **Java, Spring Boot, React.js and MySQL**,
 <p>
   <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logoColor=white"/>
 </p>
 
@@ -74,10 +64,10 @@ My primary development stack includes **Java, Spring Boot, React.js and MySQL**,
 ### Frontend Development
 
 <p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white"/>
 </p>
 
@@ -93,7 +83,7 @@ My primary development stack includes **Java, Spring Boot, React.js and MySQL**,
 <p>
   <img src="https://img.shields.io/badge/REST_APIs-0284C7?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RBAC-7C3AED?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Role_Based_Access_Control-7C3AED?style=for-the-badge"/>
 </p>
 
 ### Development Tools
@@ -115,26 +105,22 @@ My primary development stack includes **Java, Spring Boot, React.js and MySQL**,
 
 **Customer Relationship Management System**
 
-A full-stack CRM project designed to streamline customer management, sales activities, business interactions and follow-up workflows through a secure and structured application.
+A full-stack CRM application designed to streamline customer management, sales operations, business interactions and follow-up workflows through a secure and structured architecture.
 
-**Technical Highlights**
+**Key Features**
 
-- JWT-based authentication using Spring Security
-- Role-based access control for administrators, managers and sales executives
+- JWT authentication and role-based access control
 - Customer management and assignment workflows
 - Sales pipeline and deal management
 - Follow-up scheduling and interaction tracking
 - RESTful APIs with validation and exception handling
-- Database integration using Spring Data JPA and Hibernate
-- API development and testing using Postman
+- Database integration using JPA and Hibernate
 
 **Tech Stack**
 
-`Java` `Spring Boot` `Spring Security` `React.js` `MySQL` `JPA` `Hibernate` `JWT`
+`Java` `Spring Boot` `Spring Security` `React.js` `MySQL` `Hibernate` `JWT`
 
-<a href="https://github.com/DurgasiSankarRao/NEXORA-CRM">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurgasiSankarRao/NEXORA-CRM)
 
 ---
 
@@ -142,25 +128,22 @@ A full-stack CRM project designed to streamline customer management, sales activ
 
 **Modern Interactive Developer Portfolio**
 
-A modern personal portfolio designed to showcase my technical skills, development projects, professional background and software engineering journey through an immersive web experience.
+A modern, interactive personal portfolio showcasing my technical skills, development projects, professional background and software engineering journey.
 
-**Technical Highlights**
+**Key Features**
 
-- Modern component-based architecture
-- Responsive and interactive user interface
-- Cinematic entrance animations
-- Smooth scrolling and animated backgrounds
+- Modern and responsive user interface
+- Cinematic animations and interactive backgrounds
+- Smooth scrolling and navigation
 - Reusable components and consistent design system
 - Performance-focused development
-- AI-assisted development with manual integration, testing and refinement
+- AI-assisted development, manual integration and testing
 
 **Tech Stack**
 
-`Next.js` `React.js` `TypeScript` `Tailwind CSS`
+`Next.js` `React.js` `Tailwind CSS`
 
-<a href="https://github.com/DurgasiSankarRao/DSR-PORTFOLIO">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurgasiSankarRao/DSR-PORTFOLIO)
 
 ---
 
@@ -168,24 +151,21 @@ A modern personal portfolio designed to showcase my technical skills, developmen
 
 **Full Stack E-Commerce Application**
 
-A MERN-stack application designed to provide an online shopping experience with customer and administrative functionality.
+A MERN-stack application providing an online shopping experience with customer and administrative functionality.
 
-**Technical Highlights**
+**Key Features**
 
 - Product browsing, searching and filtering
 - Shopping cart functionality
 - JWT-based authentication
 - Customer and administrator functionality
 - Product and order management
-- RESTful API integration
 
 **Tech Stack**
 
 `React.js` `Node.js` `Express.js` `MongoDB` `JWT`
 
-<a href="https://github.com/DurgasiSankarRao/mern-fashion-ecommerce">
-  <img src="https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurgasiSankarRao/mern-fashion-ecommerce)
 
 ---
 
@@ -193,26 +173,21 @@ A MERN-stack application designed to provide an online shopping experience with 
 
 **Full Stack CRUD Application**
 
-A web application for managing employee information through an integrated frontend, backend and database.
+A web application for managing employee records through an integrated frontend, backend and database.
 
-**Technical Highlights**
+**Key Features**
 
-- Employee creation, retrieval, updating and deletion
-- RESTful backend APIs
+- Create, view, update and delete employee records
+- RESTful API development
 - Frontend and backend integration
 - MongoDB database operations
-- Structured employee record management
 
 **Tech Stack**
 
 `React.js` `Node.js` `Express.js` `MongoDB` `REST APIs`
 
-<a href="https://github.com/DurgasiSankarRao/employee-management-backend">
-  <img src="https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://github.com/DurgasiSankarRao/employee-management-frontend">
-  <img src="https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+[![Backend](https://img.shields.io/badge/Backend-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurgasiSankarRao/employee-management-backend)
+[![Frontend](https://img.shields.io/badge/Frontend-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/DurgasiSankarRao/employee-management-frontend)
 
 ---
 
@@ -226,36 +201,18 @@ A web application for managing employee information through an integrated fronte
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=DurgasiSankarRao&theme=tokyonight" alt="GitHub Profile Summary"/>
-
-<br/>
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DurgasiSankarRao&theme=tokyonight" alt="GitHub Statistics"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DurgasiSankarRao&theme=tokyonight" alt="Repository Languages"/>
-
-</div>
-
----
-
-## 🔥 Contribution Streak
+## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" />
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=DurgasiSankarRao&theme=tokyonight" alt="GitHub Statistics"/>
+  <img width="40%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=DurgasiSankarRao&theme=tokyonight" alt="Top Languages"/>
 </p>
 
----
+## 🔥 Contribution Activity
 
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DurgasiSankarRao&theme=tokyo-night&hide_border=true&area=true" alt="GitHub Contribution Graph"/>
-
-</div>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=DurgasiSankarRao&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+</p>
 
 ---
 
@@ -264,11 +221,11 @@ A web application for managing employee information through an integrated fronte
 | Domain | Areas of Focus |
 | :--- | :--- |
 | Core Java | OOP, Collections, Exception Handling |
-| Backend Engineering | Spring Boot, REST APIs, Layered Architecture |
-| Application Security | Spring Security, JWT, Role-Based Access |
+| Backend Development | Spring Boot, REST APIs, Layered Architecture |
+| Application Security | Spring Security, JWT, Authorization |
 | Database Management | SQL, MySQL, JPA, Hibernate |
-| Frontend Engineering | React.js, Next.js, TypeScript |
-| Software Engineering | Debugging, Clean Code, Testing, Git |
+| Frontend Development | React.js, Next.js, Responsive Design |
+| Software Engineering | Clean Code, Debugging, Testing, Git |
 
 ---
 
@@ -276,7 +233,7 @@ A web application for managing employee information through an integrated fronte
 
 > **Learn → Build → Debug → Improve → Repeat**
 
-I believe that meaningful software development goes beyond writing code. It involves understanding requirements, designing solutions, debugging problems, testing functionality and continuously improving the user experience.
+I believe in turning technical concepts into practical applications, understanding problems through debugging and continuously improving through hands-on development.
 
 ---
 
@@ -284,22 +241,24 @@ I believe that meaningful software development goes beyond writing code. It invo
 
 I'm open to software development opportunities, professional connections and collaborative projects.
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/durgasi-sankar-rao-03a270300/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="mailto:durgasisankarrao21@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+---
+
 <div align="center">
 
-<a href="https://www.linkedin.com/in/durgasi-sankar-rao-03a270300/">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:durgasisankarrao21@gmail.com">
-  <img src="https://img.shields.io/badge/Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### Thanks for visiting my profile!
+### Thanks for visiting my profile! ⭐
 
 **Building with purpose. Learning continuously. Growing as a software engineer.**
 
 </div>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E40AF,100:38BDF8&height=120&section=footer"/>
